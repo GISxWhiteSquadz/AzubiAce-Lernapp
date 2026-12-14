@@ -52,3 +52,31 @@ Bietet den Nutzerfluss über Jetpack Compose und Material Design:
             │
             ├──► [UI: Frage anzeigen & auswerten]
             └──► [Lokale DB: Historie & Lernfeld-Statistik aktualisieren]
+```
+
+## 4. Ordnerstruktur als Textbaum
+
+```text
+azubiace-blueprint/
+├── README.md
+├── ARCHITECTURE.md
+├── LICENSE
+├── .gitignore
+└── src/
+    └── com/
+        └── coresystems/
+            └── azubiace/
+                ├── data/
+                │   ├── models/            # TODO: Modelle für Beruf, Lehrjahr, Lernfeld & Quizfrage
+                │   ├── local/             # TODO: Lokale Datenbank (Room/SQLite), DAOs & Fragenhistorie
+                │   └── repository/        # TODO: Repository für Lehrplan-Daten, Statistik & Settings
+                ├── agents/
+                │   ├── curriculum/        # TODO: Agenten-Logik für Lernfeld- & Lehrjahr-Abgleich
+                │   └── deduplication/     # TODO: Anti-Wiederholungs-Agent & Prompt-Negativvorgaben
+                ├── engine/
+                │   ├── ollama/            # TODO: Lokaler Ollama-Client (z. B. /api/generate)
+                │   └── quiz/              # TODO: HybridQuizEngine & JSON-Response-Parser
+                └── ui/
+                    ├── theme/             # TODO: Compose Material Theme, Farben, Typografie
+                    ├── screens/           # TODO: Dashboard, Setup, Quiz Center, Statistik, Settings
+                    └── components/        # TODO: Wiederverwendbare UI-Bausteine
