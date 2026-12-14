@@ -11,7 +11,7 @@ Viele Lern- und Quiz-Anwendungen im Bildungsumfeld setzen auf Cloud-Abos, zentra
 ## Kern-Funktionen
 
 - **Hierarchische Ausbildungsstruktur:** Auswahl und Filterung nach *Beruf*, *Lehrjahr* (z. B. 1. bis 3. Lehrjahr) und zugehörigen *Lernfeldern* des Rahmenlehrplans.
-- **Lokale KI-Quiz-Generierung (`HybridQuizEngine`):** Erzeugung kontextbezogener Aufgaben über einen lokalen Ollama-Endpunkt (Standard: `http://localhost:11434`, Modell: `qwen2.5:3b /1,5b oder gemma`) ohne Zwang zu externen Cloud-Diensten.
+- **Lokale KI-Quiz-Generierung (`HybridQuizEngine`):** Erzeugung kontextbezogener Aufgaben über ein lokales GGUF-Modell oder lokalen Ollama-Endpunkt (Standard: `http://localhost:11434`, Modell: `qwen2.5:3b /1,5b oder gemma`) ohne Zwang zu externen Cloud-Diensten.
 - **Agenten-Schicht (`Pedagogical & Anti-Duplication Guardian`):**
   - *Curriculum-Abgleich:* Prüft Fragen und Prompts gegen den Kontext des gewählten Lernfelds und Lehrjahrs.
   - *Deduplizierung:* Gleicht geplante/generierte Fragen gegen eine lokale Historie ab und injiziert explizite Negativ-Vorgaben in den Prompt, um Wiederholungen zu vermeiden.
